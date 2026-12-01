@@ -1,0 +1,3 @@
+{
+  "install": "if ! command -v javac >/dev/null 2>&1; then sudo apt-get update && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y openjdk-21-jdk; fi && tmpdir=$(mktemp -d) && trap 'rm -rf \"$tmpdir\"' EXIT && javac --release 12 -d \"$tmpdir\" -sourcepath TowerDefense1/src $(find TowerDefense1/src -name '*.java')"
+}
